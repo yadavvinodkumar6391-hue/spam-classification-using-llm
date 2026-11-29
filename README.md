@@ -7,6 +7,7 @@ Fine-tuning a ground-up PyTorch implementation of GPT-2 (124M parameters, 12 tra
 
 ---
 
+[Run the notebook in Google Colab](https://colab.research.google.com/drive/1qq08-UizGrHCTEgMzlh74BHhl6QkX2Ad?usp=sharing)
 ## Highlights
 
 - **GPT-2 built from scratch** in PyTorch: multi-head causal attention, LayerNorm, GELU feed-forward, residual connections, and 12 stacked transformer blocks.
